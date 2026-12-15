@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Footer / page "Powered by Odoo - Create a free website" -->
+    <template id="brand_promotion_message" inherit_id="web.brand_promotion_message" priority="99">
+        <xpath expr="//t[@t-out]" position="replace"/>
+    </template>
+</odoo>

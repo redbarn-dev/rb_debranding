@@ -1,0 +1,2 @@
+// "Powered by Odoo" link on the login page (web.login_layout; not present on every install, so hidden by CSS)
+a[href*="utm_medium=auth"] { display: none !important; }
